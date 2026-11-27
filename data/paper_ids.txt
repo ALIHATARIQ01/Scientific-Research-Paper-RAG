@@ -1,0 +1,53 @@
+# ACL Anthology IDs: Large Language Models
+# Years: 2023, 2024, 2025
+
+# Knowledge of cultural moral norms in large language models
+2023.acl-long.26
+# DISCO: Distilling counterfactuals with large language models
+2023.acl-long.302
+# Large Language Models Meet NL2Code: A Survey
+2023.acl-long.411
+# CodeIE: Large Code Generation Models are Better Few-Shot Information Extractors
+2023.acl-long.855
+
+# Quantized Side Tuning: Fast and Memory-Efficient Tuning of Quantized LLMs
+2024.acl-long.1
+# GenTranslate: LLMs are Generative Multilingual Speech and Machine Translators
+2024.acl-long.5
+# Unsupervised Information Refinement Training of LLMs for RAG
+2024.acl-long.9
+# How Abilities in LLMs are Affected by Supervised Fine-tuning Data Composition
+2024.acl-long.12
+# Inference to the Best Explanation in Large Language Models
+2024.acl-long.14
+# Fundamental Capabilities of LLMs and their Applications in Domain Scenarios: A Survey
+2024.acl-long.599
+
+# M-RewardBench: Evaluating Reward Models in Multilingual Settings
+2025.acl-long.3
+# The Impossibility of Fair LLMs
+2025.acl-long.5
+# Sliding Windows Are Not the End: Full Ranking with Long-Context LLMs
+2025.acl-long.8
+# StrucText-Eval: Evaluating LLM's Reasoning Ability in Structure-Rich Text
+2025.acl-long.11
+# Literature Meets Data: A Synergistic Approach to Hypothesis Generation
+2025.acl-long.12
+# Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in LLMs
+2025.acl-long.14
+# PIC: Unlocking Long-Form Text Generation Capabilities of LLMs via Position ID Compression
+2025.acl-long.347
+# LLMs Struggle to Describe the Haystack without Human Help: Evaluation of Topic Models
+2025.acl-long.375
+# Controlled Low-Rank Adaptation with Subspace Regularization for Continued Training on LLMs
+2025.acl-long.940
+# Disentangling Language and Culture for Evaluating Multilingual LLMs
+2025.acl-long.1082
+# Do Language Models Have Semantics? On the Five Standard Positions
+2025.acl-long.1258
+# Representations of Fact, Fiction and Forecast in LLMs: Epistemics and Attitudes
+2025.acl-long.1345
+# Emergent Abilities of LLMs under Continued Pre-training for Language Adaptation
+2025.acl-long.1547
+# Just Go Parallel: Improving the Multilingual Capabilities of LLMs
+2025.acl-long.1602

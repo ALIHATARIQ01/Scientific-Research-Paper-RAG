@@ -1,0 +1,17 @@
+[
+  {"id": 1, "type": "overview", "question": "What is the main objective of the research topic covered by these papers?"},
+  {"id": 2, "type": "models", "question": "Which models are commonly used in these papers?"},
+  {"id": 3, "type": "datasets", "question": "Which datasets have the researchers used?"},
+  {"id": 4, "type": "challenges", "question": "What are the main challenges identified by the researchers?"},
+  {"id": 5, "type": "methodology", "question": "What methodologies have been proposed to address the main problem?"},
+  {"id": 6, "type": "metrics", "question": "Which evaluation metrics are used across the papers?"},
+  {"id": 7, "type": "limitations", "question": "What limitations are mentioned in the papers?"},
+  {"id": 8, "type": "future_work", "question": "What future research directions do the papers suggest?"},
+  {"id": 9, "type": "results", "question": "What performance improvements over baseline systems are reported?"},
+  {"id": 10, "type": "data_requirements", "question": "How do the approaches differ in their training data requirements?"},
+  {"id": 11, "type": "unanswerable", "question": "Do the papers report any results on hardware energy consumption?"},
+  {"id": 12, "type": "trend", "question": "How has the approach to this topic changed across publication years?"},
+  {"id": 13, "type": "benchmarks", "question": "Which benchmark datasets appear most often across the papers?"},
+  {"id": 14, "type": "baselines", "question": "Which baseline systems do the papers compare against?"},
+  {"id": 15, "type": "reproducibility", "question": "Do the papers release code or models for reproducibility?"}
+]

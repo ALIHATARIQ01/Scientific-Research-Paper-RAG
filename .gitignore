@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Paper collections may be copyrighted; rebuild them with scripts/download_papers.py
+data/papers/
+data/processed/
