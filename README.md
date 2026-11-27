@@ -107,22 +107,6 @@ streamlit run src/app.py
 
 Example comparison question: *"Compare the approaches used in the selected papers for neural machine translation."*
 
-## Step 4: Evaluation
-
-```bash
-python evaluation/evaluation.py
-```
-
-This runs all 15 questions in `evaluation/questions.json` and writes `evaluation/results.csv`. Open the CSV and fill in the manual columns:
-
-- `expected_answer`: what a correct answer should contain
-- `retrieval_relevant (Y/N)`: were the retrieved passages relevant?
-- `answer_supported (Y/N)`: is every claim in the answer supported by the retrieved passages?
-- `reference_correct (Y/N)`: do the cited papers and pages match the claims?
-- `notes`: anything else
-
-Use the table to write your evaluation report. Question 11 is a deliberate test: the system should say the papers do not contain the information.
-
 ## Running tests
 
 ```bash
@@ -137,20 +121,3 @@ python -m pytest tests/
 | Reranker | `cross-encoder/ms-marco-MiniLM-L-6-v2` |
 | Vector DB | ChromaDB (persistent, cosine similarity) |
 | LLM | Gemini (default) or OpenAI, set in `.env` |
-
-## Deliverables checklist
-
-- [ ] GitHub repository link
-- [ ] Working Streamlit application
-- [ ] Dataset description and source links (`data/metadata.csv`)
-- [ ] System architecture diagram (add an image of the diagram above, or draw one in draw.io)
-- [ ] Complete source code
-- [ ] This README with setup and execution steps
-- [ ] Evaluation report (`evaluation/results.csv` plus your written analysis)
-- [ ] Screenshots of the application (ask mode and compare mode)
-- [ ] Short demonstration video
-
-## Notes
-
-- Do not commit API keys. `.env` and the downloaded PDFs are git-ignored.
-- Do not upload the paper PDFs to GitHub unless their licenses permit redistribution. The download script lets anyone rebuild the dataset from the source links.
